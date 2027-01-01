@@ -22,9 +22,9 @@ import static org.testng.Assert.assertTrue;
 
 public class GmailTest extends BaseUiTest {
 
-    String loginUrl = "https://mail.google.com/";
-    private String email = "testerjo91@gmail.com";
-    private String password = "jotest_2020";
+    String loginUrl = "___";
+    private String email = "___";
+    private String password = "____";
     public String textSubject = "Test message";
     public String textInMessage = "This is a text in a test message";
 
@@ -37,7 +37,7 @@ public class GmailTest extends BaseUiTest {
     public void positiveVerifyInboxEmail() throws InterruptedException, AWTException {
 
         By composeButton = By.xpath("//div[7]/div[3]/div/div[2]/div/div/div/div/div/div/div/div/div[@role='button']");
-        By senderEmail = By.xpath("//tbody/tr[1]/td[4]/div[2]/span[1]/span[1][@email='testerjo91@gmail.com']");
+        By senderEmail = By.xpath("//tbody/tr[1]/td[4]/div[2]/span[1]/span[1][@email='____']");
         By subjectLastMessage = By.xpath("//tbody/tr[1]/td[5]/div[1]/div[1]/div[1]/span[1]/span[text()='" + textSubject + "'][1]");
         By textAreaInMessage = By.xpath("//div[@role='listitem']/div[1]/div/div/div/div/div[2]/div[3]/div[3]/div");
         By textInOpenedMessage = By.xpath("//div[@role='listitem']/div[1]/div/div/div/div/div[2]/div[3]/div[3]/div/div[1][contains(text(),'" + textInMessage + "')]");
