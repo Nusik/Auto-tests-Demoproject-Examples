@@ -1,14 +1,5 @@
 Tasks:
 
-1. Write automation test for mail.goolge.com
-
-- Login to mail.google.com with existing account
-
-- Create new email (with TO=*the same email*, subject, email text), attach file from your local machine, click send
-
-- Go to inbox, verify email came, verify subject, content of email, verify file is attached
-
-
 2. Write automation test which handle cookies
 
 - Login to http://demo.guru99.com/Agile_Project/Agi_V1/index.php
